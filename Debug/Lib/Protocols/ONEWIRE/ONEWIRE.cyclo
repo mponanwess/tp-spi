@@ -1,0 +1,6 @@
+../Lib/Protocols/ONEWIRE/ONEWIRE.c:11:9:ONEWIRE_Reset	2
+../Lib/Protocols/ONEWIRE/ONEWIRE.c:33:6:ONEWIRE_WriteByte	3
+../Lib/Protocols/ONEWIRE/ONEWIRE.c:47:8:ONEWIRE_ReadByte	3
+../Lib/Protocols/ONEWIRE/ONEWIRE.c:67:13:ONEWIRE_Writebit0	1
+../Lib/Protocols/ONEWIRE/ONEWIRE.c:74:13:ONEWIRE_Writebit1	1
+../Lib/Protocols/ONEWIRE/ONEWIRE.c:81:16:ONEWIRE_Readbit	1
